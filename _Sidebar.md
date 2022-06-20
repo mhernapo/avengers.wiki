@@ -1,6 +1,6 @@
 # [INICIO](Home)
 
-## Body
+## Instalaciones
 
 
-### Footer
+### Sobre nosotros
